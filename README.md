@@ -1,25 +1,17 @@
 # PCler – Entwicklung und Releases
 
-## Ausgangsstand
-- Version 1.0.0: unveränderte Landingpage, Commit `9a9476ad17e9f1462e07c0ed9ee4f3509333c1df`.
-- Sicherungsbranch: `release/v1.0.0` (nicht verändern).
-- Version 1.1.0: erste STFC-Unterseite und Navigation; derzeit zur Prüfung, nicht automatisch als produktiv betrachten.
+Statische Website mit Azure Static Web Apps und GitHub Actions. Startseite `/`, STFC Command Center `/stfc/`, Captain’s Log `/stfc/logbook/` (ab v1.2.0).
 
-## Entwicklungsprozess
-1. Änderungen in einem Feature-Branch auf Basis von main vornehmen.
-2. Pull Request nach main erstellen. Der vorhandene Azure-Static-Web-Apps-Workflow soll eine Preview bereitstellen.
-3. Preview prüfen: Startseite, STFC-Unterseite unter /stfc/, Rücknavigation, Kontakt- und SharePoint-Links, mobile Darstellung sowie Versionsangaben.
-4. Erst nach Freigabe den Pull Request mergen. Erfolgreiches Deployment in GitHub Actions und die produktive Website kontrollieren.
-5. Erfolgreich veröffentlichte Version anhand ihres Commit-SHA dokumentieren; optional einen Git-Tag setzen. Wenn kein Tag erstellt werden kann, einen unveränderten Release-Branch als Referenz verwenden.
+## Release-Referenzen
+- v1.0.0: `release/v1.0.0`, Commit `9a9476ad17e9f1462e07c0ed9ee4f3509333c1df`.
+- v1.1.0: am 15.12.2026 erfolgreich deployt, `release/v1.1.0`, Commit `dc549536a832057a53585e6f0689d90ee8406cd8`.
+- v1.2.0: Captain’s Log, in Entwicklung/Abnahme bis zum freigegebenen Merge und erfolgreichen PRD-Deployment.
 
-## Versionierung
-MAJOR.MINOR.PATCH: neue kompatible Funktionen erhöhen MINOR, Korrekturen PATCH, grundlegende inkompatible Änderungen MAJOR. Versionsnummer in beiden HTML-Footern gemeinsam aktualisieren. Release-Branches sind organisatorisch unveränderlich zu behandeln; der Commit-SHA ist die feste Referenz.
+## Entwicklung
+Siehe [AGENTS.md](AGENTS.md) für verbindliche Projektregeln, [CHANGELOG.md](CHANGELOG.md) für Änderungen und [ROADMAP.md](ROADMAP.md) für Planungen. Der vorhandene Azure-Workflow wird nicht verändert. Release-Branches bleiben unverändert; Commit-SHAs sind feste Referenzen.
 
 ## Fallback
-Bei einer fehlerhaften Veröffentlichung die Änderung per Revert-Commit auf einem neuen Branch rückgängig machen, Pull Request erstellen, prüfen und freigeben. Bei mehreren Änderungen den letzten funktionierenden Stand anhand der dokumentierten Commit-SHA wiederherstellen, ohne die Historie von main umzuschreiben. Azure soll nach Merge erneut automatisch deployen. Anschließend den Live-Stand prüfen. Ein automatischer Rollback ist nicht eingerichtet. Bei einem Fehler in der Deployment-Pipeline diese zuerst beheben.
+Fehlerhafte Änderungen per Revert-Commit auf einem neuen Branch rückgängig machen, Pull Request erstellen, QSS prüfen, Freigabe einholen, mergen und PRD-Deployment kontrollieren. Bei mehreren Änderungen den letzten funktionierenden Stand anhand der Release-Referenz wiederherstellen, ohne main umzuschreiben. Kein automatischer Rollback.
 
-## Umfang v1.1.0
-- Neue statische STFC-Startseite und Navigation in beide Richtungen.
-- Bestehendes Design, Kontaktformular und SharePoint-Verweis bleiben erhalten.
-- Keine Accountdaten, kein Blog, keine FAQ, kein Eventkalender, keine externen Bibliotheken.
-- Bestehender Azure-Workflow unverändert.
+## Captain’s Log
+Ein Beitrag besteht aus einer eigenständigen HTML-Datei in `stfc/logbook/posts/` und einem Metadatensatz in `stfc/logbook/posts.json`. Eindeutiger Slug (ISO-Datum plus Stichwort), ISO-Datum, Titel, Kurzbeschreibung, Kategorien. Die Übersicht sortiert automatisch neueste zuerst, bietet Suche und lädt weitere Treffer portionsweise. Das Styling liegt zentral in `style.css`; `blog.js` verwaltet die Übersicht. Artikel-URLs nach Veröffentlichung stabil halten. Bei neuen Beiträgen auch die No-JS-Links in der Übersicht ergänzen (oder aktuell halten). Keine Software-Versionsänderung für rein redaktionelle Beiträge. Private Originale bleiben außerhalb des öffentlichen Repositorys.
