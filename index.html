@@ -161,6 +161,15 @@
       .card{ grid-column: span 12; }
       .hero h1{ font-size: 24px; }
     }
+  
+    a.btn:focus-visible, footer a:focus-visible, .back:focus-visible { outline: 3px solid #a9ccff; outline-offset: 4px; }
+    footer { gap: 8px 16px; }
+    .version { white-space: nowrap; }
+    .back { color: var(--text); text-decoration: none; font-size: 14px; }
+    .back:hover { text-decoration: underline; }
+    .wide { grid-column: span 12; }
+    .eyebrow { color: #a9ccff; font-size: 12px; font-weight: 700; letter-spacing: 1.4px; margin-bottom: 10px; }
+    .note { padding: 0 18px 18px; color: var(--muted); font-size: 13px; line-height: 1.6; margin: 0; }
   </style>
 </head>
 <body>
@@ -202,10 +211,17 @@
             </a>
           </div>
         </div>
+        <div class="card wide">
+          <h2>STFC Command Center</h2>
+          <p>Ein unabhängiges Fanprojekt zu Star Trek Fleet Command. Hier entsteht ein zentraler Ort für Strategien, Logbuch und Spielwissen.</p>
+          <div class="actions">
+            <a class="btn" href="/stfc/">Command Center öffnen</a>
+          </div>
+        </div>
       </section>
 
       <footer>
-        <span>© <span id="y"></span> PCler</span>
+        <span>© <span id="y"></span> PCler · <span class="version">v1.1.0</span></span>
         <span>
           <a href="https://pcler.sharepoint.com/sites/Start">Interner Bereich (SharePoint)</a>
         </span>
