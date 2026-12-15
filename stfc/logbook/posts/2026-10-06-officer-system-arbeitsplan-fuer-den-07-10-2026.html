@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Officer-System: Arbeitsplan für den 07.10.2026 | Quarks Consulting</title><meta name="description" content="Für den 07.10.2026 ist ein vertiefter Arbeitstag zum Officer-System geplant. Ziel ist ausdrücklich kein einmaliger Crew-Check, sondern ein dauerhaft wartbares System, das aktuellen Officer-Bestand, reale Einsatz-Crews, strategische …"><link rel="stylesheet" href="/stfc/logbook/style.css"></head><body><div class="wrap"><nav aria-label="Brotkrumennavigation"><a href="/">PCler</a><span aria-hidden="true">/</span><a href="/stfc/">STFC</a><span aria-hidden="true">/</span><a href="/stfc/logbook/">Captain’s Log</a></nav><main><header class="hero"><div class="eyebrow">Captain’s Log · Quarks Consulting</div><time datetime="2026-10-06">06.10.2026</time><h1>Officer-System: Arbeitsplan für den 07.10.2026</h1><p>Für den 07.10.2026 ist ein vertiefter Arbeitstag zum Officer-System geplant. Ziel ist ausdrücklich kein einmaliger Crew-Check, sondern ein dauerhaft wartbares System, das aktuellen Officer-Bestand, reale Einsatz-Crews, strategische …</p></header><div class="content"><article>
+<h2>Captain&#39;s Note</h2>
+<p>Für den 07.10.2026 ist ein vertiefter Arbeitstag zum Officer-System geplant. Ziel ist ausdrücklich kein einmaliger Crew-Check, sondern ein dauerhaft wartbares System, das aktuellen Officer-Bestand, reale Einsatz-Crews, strategische Bewertung und künftige Investitionsentscheidungen miteinander verbindet.</p>
+<p>ACCOUNT</p>
+<p>BORDZEIT</p>
+<p>STATUS</p>
+<p>ARCHIV</p>
+<p>QuarksConsulting</p>
+<p>06.10.2026</p>
+<p>MISSION PLAN</p>
+<p>Eintrag 004</p>
+<p>OBJECTIVE</p>
+<p>Zielbild Ein Officer-, Crew- und Investment-System für QuarksConsulting aufbauen. Es soll zuverlässig beantworten: Was ist vorhanden? Welche Crew wird wofür eingesetzt? Wo liegen Schwächen und ungenutzte Potenziale? Welche nächste Officer-Investition erzeugt realen Account-Value?</p>
+<p>SOURCE</p>
+<p>Datenquellen und Schritt 0 Aktuellen Spock-Fetch als technische Source of Truth, STFC_Reference_Officers.json für Fähigkeiten und Werte sowie die vorhandenen F12-/Spock-Rohdaten verwenden. Zuerst systematisch klären, welche Officer-Felder tatsächlich geliefert werden und welche Informationen weiterhin manuell ergänzt werden müssen.</p>
+<p>XLSX</p>
+<p>STFC_Officer_Roster.xlsx Eine menschenlesbare Arbeitsdatenbank mit einer Zeile pro Officer aufbauen: Portrait, Name, Rarity, Unlock-Status, Level, Rank/Tier, Shards, Captain Maneuver, Officer Ability, Below-Deck-Fähigkeit, Traits, aktuelle Effektwerte sowie spätere Analysefelder. Im Tagesgeschäft soll dieses Roster die erste aufbereitete Quelle sein; Spock bleibt die technische Rohquelle für Updates.</p>
+<p>PORTRAIT</p>
+<p>Officer-Portraits testen An einem einzelnen Officer die komplette Kette Officer-ID → Spock-Rohdaten → Portrait → Excel-Probezeile testen. Wenn die Bilddaten oder Bildreferenzen zuverlässig nutzbar sind, die Portraits automatisiert für den gesamten Roster einbetten.</p>
+<p>PRESET</p>
+<p>Reale Crews erfassen Die tatsächlich verwendeten Presets möglichst strukturiert als Text erfassen: Preset/Schiff – Captain – Officer links – Officer rechts – Below Decks. Bewertet werden nicht nur theoretische Meta-Crews, sondern die real eingesetzten Setups gegen die besten auf dem Account verfügbaren Alternativen.</p>
+<p>LOOPS</p>
+<p>Loops und Benchmark Die wichtigsten Einsatzgebiete nach PvE/Daily Grinding, Spezial-Hostiles, Boss/Waves, Q-Trials, Solo-/Spezial-Armadas, Arena/Incursions/PvP, Mirror, Borg, Dominion, Mining/Utility und Away Teams strukturieren. Der derzeit unangenehmste Grenz-Loop dient als Benchmark; dort gezielt Damage, Mitigation, Hull/Shield, Crit, Kampfzeit und Spezialmechaniken als mögliche Limits prüfen.</p>
+<p>CREW</p>
+<p>Preset-Architektur und Konkurrenz Nicht für jeden Inhalt zwangsläufig eine eigene perfekte Crew bauen. Prüfen, ob wenige Presets 90–95 % der optimalen Leistung mit deutlich weniger Umbauaufwand liefern. Below-Deck-Nutzung, Away Teams und Konkurrenz um denselben Officer über mehrere gleichzeitig benötigte Schiffe ausdrücklich berücksichtigen.</p>
+<p>ROI</p>
+<p>Investmentmodell und Lücken Officer-Upgrades nach realem Nutzen bewerten: betroffene Kern-Crews, Ability-Breakpoints, Zahl relevanter Loops, Badge-/Ressourcenkosten und Opportunitätskosten. Fehlende Officers danach priorisieren, ob sie neue Mechaniken eröffnen, mehrere Kern-Loops verbessern oder nur marginalen Mehrwert liefern. Ergebnis: Investment-Watchlist und strategische Lückenliste.</p>
+<p>DOCX</p>
+<p>STFC_Officer_Strategy.docx Ein menschenlesbares „QuarksConsulting Officer Field Manual“ nach Loops und Use Cases erstellen. Darin: aktuelle Crew, Funktionsprinzip, Schwachstellen, Alternativen, Below Decks, nächste Verbesserung, kritische Officer-Lücken, Breakpoints und Investmentstrategie. Keine bloße Duplikation des Excel-Rosters.</p>
+<p>AUTO</p>
+<p>Regelmäßige Aktualisierung Nach Stabilisierung des Datenmodells einen wöchentlichen Ablauf planen: neuer Spock-Fetch → Vergleich mit Officer-Roster → relevante Änderungen identifizieren → Roster aktualisieren → mögliche Strategieauswirkung melden. Die Strategy-Datei wird dabei niemals automatisch verändert; Änderungen erfolgen nur nach ausdrücklicher Freigabe.</p>
+<p>ARCH</p>
+<p>Projektarchitektur Projektprompt = dauerhafte Regeln und Quellenhierarchie; Advisor Context = übergreifende Strategie; Spock = aktueller Ist-Zustand; Officer-JSON = technische Referenz; Officer-Roster = aufbereiteter Bestand; Officer-Strategy = Crew- und Investmentwissen; Account-Logbuch = historische Dokumentation. SharePoint-Dateien werden ausschließlich nach ausdrücklicher Freigabe verändert.</p>
+<p>ORDER</p>
+<p>Arbeitsreihenfolge 07.10.2026 A: Daten und verfügbare Officer-Felder verstehen. B: Excel-Datenmodell festlegen. C: Portrait-Prototyp bauen. D: kompletten Roster erzeugen. E: reale Presets und relevante Loops ergänzen. F: Crews, Grenz-Loop, Below Decks, Away Teams, Lücken und Investments analysieren. G: Strategy-Dokument strukturieren/erstellen. H: notwendige Prompt-/Advisor-Ergänzungen formulieren und nur nach Freigabe übernehmen. I: wöchentlichen Abgleich definieren und einrichten.</p>
+<p>SUCCESS</p>
+<p>Erfolgskriterium Ein erfolgreicher erster Arbeitstag muss nicht jede Folgearbeit abschließen. Wenn Datenmodell, Roster und die fachliche Analyse bis einschließlich Phase F belastbar stehen, ist die Grundlage gelegt. Das langfristige Ziel lautet: Veränderungen im Account erkennen und daraus nachvollziehbar ableiten, ob Crew oder nächste Officer-Investition angepasst werden sollte.</p>
+<p>PROFIT</p>
+<p>Ferengi Assessment Ferengi-Leitspruch: „Daten zeigen Dir, was Du besitzt. Profit entsteht, wenn Du weißt, was Du damit anfangen sollst.“</p>
+</article><p class="notice">Historischer Logbucheintrag vom 06.10.2026, für die öffentliche Ausgabe formatiert und gegebenenfalls redaktionell angepasst. Zahlen und Planungen beziehen sich auf den damaligen Stand.</p><p><a href="/stfc/logbook/">← Alle Logbucheinträge</a></p></div><footer><span>© <span id="y"></span> PCler · Quarks Consulting</span><a href="/stfc/">STFC Command Center</a></footer></main></div><script src="/stfc/logbook/year.js" defer></script></body></html>

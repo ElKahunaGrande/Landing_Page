@@ -1,6 +1,10 @@
 # Changelog
 
-## [1.2.0] – zur Abnahme
+## Content-Release – Historisches Logbuch (zur Abnahme)
+- 42 historische Beiträge vom 05.10. bis 15.12.2026, davon 39 neu und drei inhaltlich erweitert.
+- Originale Ingame-Details weitgehend erhalten, bestehende Artikel-URLs unverändert, V1.2.0 bleibt bestehen.
+
+## [1.2.0] – 2026-12-15
 - Captain’s Log als STFC-Unterseite mit eigener Navigationskachel.
 - Chronologische Übersicht, Suche, eigenständige Artikel-URLs und gemeinsames Styling.
 - Drei redaktionell gekürzte öffentliche Archivbeiträge.

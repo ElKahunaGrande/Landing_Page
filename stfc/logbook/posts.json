@@ -31,5 +31,407 @@
       "Forschung",
       "Artefakte"
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "slug": "2026-12-11-wochenbilanz-58er-borg-armadas-und-196-stufen-profit",
+    "title": "Wochenbilanz: 58er Borg-Armadas und 196 Stufen Profit!",
+    "summary": "Sternzeit 11.12.2026 – Öffnet die Tresore und poliert die Latinum-Barren! Mein größter Geschäftsabschluss dieser Woche: Die Level-58-Conqueror-Borg-Solo-Armadas sind gefallen. Noch muss ich nach jedem Sieg zur Reparatur …",
+    "tags": [
+      "Effizienz",
+      "Accountentwicklung",
+      "PvE"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "slug": "2026-12-10-incursion-nachbereitung-bold-station-defense-gezielt-verstaerkt",
+    "title": "Incursion-Nachbereitung: BOLD Station Defense gezielt verstärkt",
+    "summary": "Sternzeit 10.12.2026 – Nach der erfolgreichen Incursion vom 5. Dezember nutzt der Captain die Konsolidierungsphase auf OPS58 gezielt zur Weiterentwicklung der BOLD Station Defense. Das Dienstags-Forschungsevent endet trotz …",
+    "tags": [
+      "Events",
+      "Accountentwicklung",
+      "PvP"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "slug": "2026-12-09-elite-solo-waves-drei-runs-ohne-verluste-oder-zwischenreparatur",
+    "title": "Elite Solo Waves: drei Runs ohne Verluste oder Zwischenreparatur",
+    "summary": "Sternzeit 09.12.2026 – Auf OPS58 ist ein wichtiger Effizienz-Meilenstein erreicht: Drei Level-50-Elite-Solo-Wave-Runs am selben Tag, ohne Schiffsverluste und ohne Reparatur zwischen den Runs. Früher gingen auf dieser Stufe zwei …",
+    "tags": [
+      "PvE"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "slug": "2026-12-08-fc-offensive-spock-r13-lorca-skills-und-sieben-befoerderungen",
+    "title": "FC-Offensive: Spock R13, Lorca-Skills und sieben Beförderungen",
+    "summary": "Sternzeit 08.12.2026 – Der Montag stand im Zeichen gezielter Investitionen in Fleet Commander und Offiziere. Der Spock-Vergleich vom 07.12., 07:21 Uhr, bis 08.12., 07:35 Uhr, bestätigt die Fortschritte auf OPS58. Eine weitere …",
+    "tags": [
+      "Offiziere",
+      "Fleet Commander"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "slug": "2026-12-07-incursion-alle-slbs-gewonnen-janeway-max-und-54-forschungslevel",
+    "title": "Incursion: alle SLBs gewonnen, Janeway MAX und 54 Forschungslevel",
+    "summary": "Sternzeit 07.12.2026 – QuarksConsulting blickt auf ein außergewöhnlich erfolgreiches Wochenende (5.–6. Dezember) zurück. Obwohl der gegnerische Server die Incursion am Samstag knapp gewann, belegte der Captain sämtliche …",
+    "tags": [
+      "Offiziere",
+      "Forschung",
+      "Events",
+      "PvP"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "slug": "2026-11-30-drei-g5-miner-starke-offiziere-und-kurs-auf-konsolidierung",
+    "title": "Drei G5-Miner, starke Offiziere und Kurs auf Konsolidierung",
+    "summary": "Sternzeit 30.11.2026 – Die G5-Mining-Flotte ist komplett: USS Beatty erreicht T4, Vrax und Mow’ga gehen auf T5 in Dienst. Die Investitionen sichern zusätzliche Planetfall-Kirk-Shards im Spend-Event; der Captain führt aktuell das …",
+    "tags": [
+      "Offiziere",
+      "Flotte"
+    ]
+  },
+  {
+    "date": "2026-11-28",
+    "slug": "2026-11-28-ops58-beatty-im-dienst-und-talios-loop-abgeschlossen-doppelter-event-erf",
+    "title": "OPS58, Beatty im Dienst und Talios-Loop abgeschlossen – doppelter Event-Erfolg",
+    "summary": "Sternzeit 28.11.2026 – QuarksConsulting hat am 27. November OPS58 erreicht – früher als ursprünglich geplant und ohne spürbar zusätzlichen Daily-Aufwand. Der Aufstieg ist nicht nur ein Power-Sprung: Die USS Beatty ist auf Tier 2 im …",
+    "tags": [
+      "Events",
+      "Flotte",
+      "Accountentwicklung",
+      "PvE"
+    ]
+  },
+  {
+    "date": "2026-11-25",
+    "slug": "2026-11-25-forschungs-offensive-167-level-und-ein-souveraener-slb-vorsprung",
+    "title": "Forschungs-Offensive – 167 Level und ein souveräner SLB-Vorsprung",
+    "summary": "Sternzeit 25.11.2026 – Das lange ersehnte Forschungsevent vom 24. November hat sich ausgezahlt: QuarksConsulting führt laut Captain-Meldung mit weitem Abstand das Solo-Leaderboard an. Die seit OPS57 aufgeschobenen Investitionen …",
+    "tags": [
+      "Forschung",
+      "Events"
+    ]
+  },
+  {
+    "date": "2026-11-22",
+    "slug": "2026-11-22-ops57-erreicht-g5-epic-economy-flottenspruenge-und-312-forschungslevel",
+    "title": "OPS57 erreicht – G5-Epic-Economy, Flottensprünge und 312 Forschungslevel",
+    "summary": "Sternzeit 22.11.2026 – QuarksConsulting erreicht am 21. November OPS57. Die kurze OPS56-Etappe war keineswegs ein Durchmarsch ohne Substanz: Die Flotte wurde auf mehreren Fronten gestärkt, neun Offiziere befördert, die Forschung …",
+    "tags": [
+      "Forschung",
+      "Flotte",
+      "Accountentwicklung"
+    ]
+  },
+  {
+    "date": "2026-11-16",
+    "slug": "2026-11-16-ops56-sanctus-t7-outlaw-abschluss-und-neue-farming-breakpoints",
+    "title": "OPS56, Sanctus T7, Outlaw-Abschluss und neue Farming-Breakpoints",
+    "summary": "Sternzeit 16.11.2026 – Sechs Tage nach dem letzten Eintrag blickt QuarksConsulting auf eine außergewöhnlich produktive Etappe zurück: OPS56 ist erreicht, die Sanctus wurde praktisch sofort gebaut und nach Captain-Meldung auf Tier 7 …",
+    "tags": [
+      "Flotte",
+      "Accountentwicklung",
+      "PvE"
+    ]
+  },
+  {
+    "date": "2026-11-10",
+    "slug": "2026-11-10-fc-ft-ct-slb-triumphiert-level-56-outpost-bezwungen-und-nachhaltige-upgr",
+    "title": "FC/FT/CT-SLB triumphiert – Level-56-Outpost bezwungen und nachhaltige Upgrades",
+    "summary": "Sternzeit 10.11.2026 – Der FC/FT/CT-Event vom 09.11. endet für QuarksConsulting mit einem souveränen, nach Aussage des Captains deutlich herausgefahrenen Platz 1 im Solo-Leaderboard. Die Spock-Snapshots vom 07.11. (10:41 Uhr), …",
+    "tags": [
+      "Fleet Commander",
+      "Technologie",
+      "Events",
+      "PvE"
+    ]
+  },
+  {
+    "date": "2026-11-09",
+    "slug": "2026-11-09-incursion-triumph-allianz-zusammenschluss-und-eine-flotte-im-aufwind",
+    "title": "Incursion-Triumph, Allianz-Zusammenschluss und eine Flotte im Aufwind",
+    "summary": "Sternzeit 09.11.2026 – Rückblick auf das Incursion-Wochenende vom 07. bis 09.11.: Ein besonders erfolgreiches Kapitel für QuarksConsulting! Neben den intensiven Incursion-Kämpfen markiert der Zusammenschluss der Allianzen einen …",
+    "tags": [
+      "Events",
+      "Flotte",
+      "PvP"
+    ]
+  },
+  {
+    "date": "2026-11-05",
+    "slug": "2026-11-05-occ-40-elite-outpost-bezwungen-zwei-eventtage-voller-profit",
+    "title": "OCC 40: Elite-Outpost bezwungen – zwei Eventtage voller Profit!",
+    "summary": "Sternzeit 05.11.2026 – Rückblick auf die Forschungs- und Gebäudetage vom 03. und 04.11.: Zwei starke Eventtage für QuarksConsulting! Der Spock-Vergleich vom 03.11. (08:07 Uhr) über den 04.11. (08:41 Uhr) bis zum 05.11. (08:17 Uhr) …",
+    "tags": [
+      "Events",
+      "Effizienz",
+      "PvE"
+    ]
+  },
+  {
+    "date": "2026-11-03",
+    "slug": "2026-11-03-locutus-offensive-zwei-starke-squalls-und-100-villain-shards",
+    "title": "Locutus-Offensive, zwei starke Squalls und 100 Villain-Shards!",
+    "summary": "Sternzeit 03.11.2026 – Rückblick auf Montag, den 02.11.: Ein ausgesprochen erfolgreicher Investitionsabend für QuarksConsulting! Der Spock-Vergleich vom 02.11. (07:19 Uhr) zum 03.11. (08:07 Uhr) zeigt einen großen Schub bei Fleet …",
+    "tags": [
+      "Flotte"
+    ]
+  },
+  {
+    "date": "2026-11-01",
+    "slug": "2026-11-01-g3-material-wird-zum-slb-gold-zwei-events-kluge-investitionen",
+    "title": "G3-Material wird zum SLB-Gold – zwei Events, kluge Investitionen",
+    "summary": "Sternzeit 01.11.2026 – Rückblick auf den 31.10.: QuarksConsulting verwandelt vorhandene Blueprints und günstige G3-Materialien in einen aussichtsreichen Spitzenplatz im Material-Spend-Solo-Leaderboard. Der Captain steht zum …",
+    "tags": [
+      "Events",
+      "Effizienz"
+    ]
+  },
+  {
+    "date": "2026-10-30",
+    "slug": "2026-10-30-sechs-fleet-commander-grosser-schiffsausbau-und-wieder-slb-platz-1",
+    "title": "Sechs Fleet Commander, großer Schiffsausbau und wieder SLB-Platz 1!",
+    "summary": "Sternzeit 30.10.2026 – Rückblick auf Donnerstag, den 29.10.: Der lange erwartete Schiffsausbau wird für QuarksConsulting zu einem der wertvollsten Account-Tage des Monats! Der Spock-Vergleich vom 29.10. (06:51 Uhr) zum 30.10. …",
+    "tags": [
+      "Fleet Commander",
+      "Events",
+      "Flotte"
+    ]
+  },
+  {
+    "date": "2026-10-29",
+    "slug": "2026-10-29-ein-freier-tag-fuer-die-flotte-sieben-gebaeude-forschung-und-neue-tech",
+    "title": "Ein freier Tag für die Flotte: Sieben Gebäude, Forschung und neue Tech",
+    "summary": "Sternzeit 29.10.2026 – Rückblick auf Mittwoch, den 28.10.: Der Captain hatte frei und widmete sich einen ganzen Tag lang intensiv Star Trek Fleet Command. Der Beginn des Building-Upgrade-Events wurde zum Anlass für einen …",
+    "tags": [
+      "Forschung",
+      "Technologie",
+      "Flotte",
+      "Accountentwicklung"
+    ]
+  },
+  {
+    "date": "2026-10-28",
+    "slug": "2026-10-28-forschungsabend-mit-103-stufen-effizienz-armadas-und-incursion-abwehr",
+    "title": "Forschungsabend mit 103 Stufen – Effizienz, Armadas und Incursion-Abwehr",
+    "summary": "Sternzeit 28.10.2026 – Rückblick auf Dienstag, den 27.10.: Ein kräftiger Forschungsschub für QuarksConsulting! Der Spock-Vergleich vom 27.10. (07:29 Uhr) zum 28.10. (08:22 Uhr) dokumentiert 75 veränderte Forschungen und 103 …",
+    "tags": [
+      "Forschung",
+      "Events",
+      "Effizienz",
+      "PvE"
+    ]
+  },
+  {
+    "date": "2026-10-27",
+    "slug": "2026-10-27-interstellar-dominance-gewonnen-fc-offensive-und-breiter-account-profit",
+    "title": "Interstellar Dominance gewonnen – FC-Offensive und breiter Account-Profit",
+    "summary": "Sternzeit 27.10.2026 – Rückblick auf Montag, den 26.10.: QuarksConsulting landet erneut auf Platz 1 im Solo-Leaderboard des Interstellar-Dominance-Events! Die Investitionen in Fleet Commander, Forbidden Tech, Cutting-Edge Tech und …",
+    "tags": [
+      "Fleet Commander",
+      "Effizienz"
+    ]
+  },
+  {
+    "date": "2026-10-26",
+    "slug": "2026-10-26-defiant-am-ziel-vier-befoerderungen-und-ein-profitabler-wochenausklang",
+    "title": "Defiant am Ziel – vier Beförderungen und ein profitabler Wochenausklang",
+    "summary": "Sternzeit 26.10.2026: QuarksConsulting schließt eine außergewöhnlich erfolgreiche Eventwoche ab! Sämtliche Ticketed Events inklusive Recruiting wurden erledigt, dazu Trick-Event, Solo-Armadas und FKR-Elitefarming. In den …",
+    "tags": [
+      "Offiziere",
+      "Flotte",
+      "Effizienz"
+    ]
+  },
+  {
+    "date": "2026-10-24",
+    "slug": "2026-10-24-dreifacher-event-profit-und-erneut-platz-1-im-power-gain",
+    "title": "Dreifacher Event-Profit und erneut Platz 1 im Power Gain!",
+    "summary": "Sternzeit 24.10.2026: Wieder ein Grund zum Feiern auf der Brücke der QuarksConsulting! Der Captain verbindet Alliance Tournament, Latinum Spend und Power Gain zu einem ausgesprochen profitablen Eventabend. Und die schönste …",
+    "tags": [
+      "Events",
+      "Effizienz"
+    ]
+  },
+  {
+    "date": "2026-10-23",
+    "slug": "2026-10-23-schiffsevent-drei-tier-spruenge-und-reichlich-profit",
+    "title": "Schiffsevent: Drei Tier-Sprünge und reichlich Profit!",
+    "summary": "Sternzeit 23.10.2026: Der Captain reibt sich die Hände! Das Schiffs-Upgrade-Event bringt glänzende Erfolge: Drei Schiffe steigen im Tier auf, weitere Module werden verstärkt – und QuarksConsulting steht am Morgen auf Platz 1 des …",
+    "tags": [
+      "Events",
+      "Flotte",
+      "Effizienz"
+    ]
+  },
+  {
+    "date": "2026-10-22",
+    "slug": "2026-10-22-strategischer-durchbruch-fc-entwicklungsplan-steht",
+    "title": "Strategischer Durchbruch: FC-Entwicklungsplan steht",
+    "summary": "Sternzeit 22.10.2026: QuarksConsulting meldet einen strategischen Durchbruch! Aus der heute abgeschlossenen Fleet-Commander-IST-Analyse ist ein verbindlicher Entwicklungsplan für Ränge, Level und Skills entstanden. Die …",
+    "tags": [
+      "Fleet Commander",
+      "Strategie"
+    ]
+  },
+  {
+    "date": "2026-10-22",
+    "slug": "2026-10-22-grosser-archiv-meilenstein-fleet-commander-vollstaendig-erfasst",
+    "title": "Großer Archiv-Meilenstein: Fleet Commander vollständig erfasst",
+    "summary": "Ein großer Sieg für das Bordarchiv von QuarksConsulting! Am 22. Oktober 2026 wurde die vollständige IST-Analyse der Fleet Commander als dauerhaftes, direkt nutzbares Word-Nachschlagewerk im SharePoint abgeschlossen. Aus verstreuten …",
+    "tags": [
+      "Fleet Commander",
+      "Strategie"
+    ]
+  },
+  {
+    "date": "2026-10-22",
+    "slug": "2026-10-22-grosser-stationserfolg-occ-38-und-wok-scotty-rang-4",
+    "title": "Großer Stationserfolg: OCC 38 und WOK Scotty Rang 4",
+    "summary": "Was für ein erfolgreicher Bauabend für QuarksConsulting auf Server 162! Mit Beginn des Station-Building-Events am 21. Oktober wurde die Station an allen verfügbaren Stellen vorangebracht. Der Spock-Vergleich vom 21.10. um 07:10 Uhr …",
+    "tags": [
+      "Offiziere",
+      "Accountentwicklung"
+    ]
+  },
+  {
+    "date": "2026-10-20",
+    "slug": "2026-10-20-research-day-127-level-und-25-forschungsmaxima",
+    "title": "Research Day: 127 Level und 25 Forschungsmaxima",
+    "summary": "Ein Forschungstag mit beeindruckender Bilanz! Der Spock-Vergleich vom 20.10. (08:00 Uhr) zum 21.10. (07:10 Uhr) bestätigt 92 verbesserte Forschungsprojekte und insgesamt 127 zusätzliche Level. Acht Forschungen wurden neu …",
+    "tags": [
+      "Forschung"
+    ]
+  },
+  {
+    "date": "2026-10-17",
+    "slug": "2026-10-17-zwei-refits-power-gain-und-erfolgreiche-arena-nacht",
+    "title": "Zwei Refits, Power Gain und erfolgreiche Arena-Nacht",
+    "summary": "Doppelter Grund zum Feiern auf Server 162: QuarksConsulting hat sowohl das Excelsior-Refit als auch das Voyager-Refit freigeschaltet! Besonders das neue Excelsior-Refit ist ein möglicher Wendepunkt für den Daily-Loop. Bereits beim …",
+    "tags": [
+      "Technologie",
+      "Events",
+      "PvP"
+    ]
+  },
+  {
+    "date": "2026-10-12",
+    "slug": "2026-10-12-stfc-account-cockpit-v1-0-ab-heute-live",
+    "title": "STFC Account Cockpit v1.0 – ab heute live!",
+    "summary": "Mission erfüllt! Am 12. Oktober 2026 geht das STFC Account Cockpit v1.0 für QuarksConsulting auf Server 162 live. Aus täglichen Spock-Fetch-Daten wurde ein automatisierter Inventarbericht: Der erfolgreiche Child-Flow liefert nun …",
+    "tags": [
+      "Strategie"
+    ]
+  },
+  {
+    "date": "2026-10-08",
+    "slug": "2026-10-08-ein-grosser-schritt-in-einer-grossen-woche-fuer-quarksconsulting",
+    "title": "Ein großer Schritt in einer großen Woche für QuarksConsulting!",
+    "summary": "Ein großer Schritt in einer großen Woche für QuarksConsulting! Kaum war OPS55 erreicht und der erfolgreiche Gebäudesprung gefeiert, folgte am 8. Oktober ein weiterer Triumph: Platz 1 im Starship Armament SLB und das Starship …",
+    "tags": [
+      "Accountentwicklung"
+    ]
+  },
+  {
+    "date": "2026-10-07",
+    "slug": "2026-10-07-ops55-slb-sieg-und-ein-tag-voller-neuer-moeglichkeiten",
+    "title": "OPS55, SLB-Sieg und ein Tag voller neuer Möglichkeiten",
+    "summary": "Ein Triumph für QuarksConsulting! Der Sprung auf OPS55 gelang mitten in einem ausgesprochen erfolgreichen Building Event – gekrönt von Platz 1 im Solo Leaderboard. 55 Gebäude-Einträge veränderten sich: wichtige Spezialgebäude …",
+    "tags": [
+      "Events",
+      "Accountentwicklung"
+    ]
+  },
+  {
+    "date": "2026-10-07",
+    "slug": "2026-10-07-ops55-erreicht-ein-profitabler-sprung-in-neue-sektoren",
+    "title": "OPS55 erreicht – ein profitabler Sprung in neue Sektoren",
+    "summary": "Ein Meilenstein für QuarksConsulting: OPS55 ist erreicht! Das heutige Building Event war ausgesprochen lukrativ – ein erfolgreicher Abend, der nicht nur die Station wachsen ließ, sondern den Kurs auf neue Chancen freimacht. Die …",
+    "tags": [
+      "Effizienz",
+      "Accountentwicklung"
+    ]
+  },
+  {
+    "date": "2026-10-07",
+    "slug": "2026-10-07-inventar-check-reserven-und-aktive-farm-prioritaeten",
+    "title": "Inventar-Check: Reserven und aktive Farm-Prioritäten",
+    "summary": "Der Snapshot-Vergleich 06.10. 16:41 → 07.10. 07:52 zeigt insgesamt eine gesunde Account-Economy. Der Research Day hat erwartbar Mirror Dust, Ascension Particles, Away-Team-Ressourcen, G5 Refined Materials und einzelne …",
+    "tags": [
+      "Effizienz"
+    ]
+  },
+  {
+    "date": "2026-10-07",
+    "slug": "2026-10-07-research-day-effizienz-g5-fundament-und-ascension",
+    "title": "Research Day: Effizienz, G5-Fundament und Ascension",
+    "summary": "Der Forschungsabend vom 06.10.2026 war ein großer Account-Sprung: Im Vergleich der Spock-Snapshots vom 06.10. 16:41 und 07.10. 07:52 wurden 167 Forschungs-Knoten verändert und insgesamt 211 Forschungslevel hinzugewonnen. Der …",
+    "tags": [
+      "Forschung",
+      "Effizienz"
+    ]
+  },
+  {
+    "date": "2026-10-06",
+    "slug": "2026-10-06-fc-ft-ct-event-lorca-und-qsd-als-schwerpunkt",
+    "title": "FC/FT/CT-Event: Lorca und QSD als Schwerpunkt",
+    "summary": "Der Vergleich zum Montagmorgen zeigt einen klar fokussierten Progress im FC-/FT-/CT-Bereich. Gabriel Lorca stieg von Rank 18 / Level 89 auf Rank 19 / Level 93; besonders wichtig ist Forbidden Power von Level 2 auf 13, wodurch die …",
+    "tags": [
+      "Fleet Commander",
+      "Technologie",
+      "Events"
+    ]
+  },
+  {
+    "date": "2026-10-06",
+    "slug": "2026-10-06-officer-roster-als-zentrale-auswertungsbasis-angelegt",
+    "title": "Officer-Roster als zentrale Auswertungsbasis angelegt",
+    "summary": "Heute wurde mit dem STFC Officer Roster eine zentrale, menschenlesbare Arbeitsgrundlage für die regelmäßige Bewertung des Officer-Bestands und der real eingesetzten Crews geschaffen. Die Datei verbindet den aktuellen Accountzustand …",
+    "tags": [
+      "Offiziere"
+    ]
+  },
+  {
+    "date": "2026-10-06",
+    "slug": "2026-10-06-officer-system-arbeitsplan-fuer-den-07-10-2026",
+    "title": "Officer-System: Arbeitsplan für den 07.10.2026",
+    "summary": "Für den 07.10.2026 ist ein vertiefter Arbeitstag zum Officer-System geplant. Ziel ist ausdrücklich kein einmaliger Crew-Check, sondern ein dauerhaft wartbares System, das aktuellen Officer-Bestand, reale Einsatz-Crews, strategische …",
+    "tags": [
+      "Offiziere",
+      "Strategie"
+    ]
+  },
+  {
+    "date": "2026-10-05",
+    "slug": "2026-10-05-technische-referenzdatenbank-aus-spock-daten-aufgebaut",
+    "title": "Technische Referenzdatenbank aus Spock-Daten aufgebaut",
+    "summary": "Heute wurde die technische Basis der STFC-Beratung deutlich erweitert. Aus mehreren HAR-Mitschnitten von Spock's Club wurden die statischen Spieldefinitionen für Fleet Commander, Officer, Research und Artefakte erschlossen. Ziel …",
+    "tags": [
+      "Technologie",
+      "Strategie"
+    ]
+  },
+  {
+    "date": "2026-10-05",
+    "slug": "2026-10-05-stfc-beratungssystem-neu-geordnet",
+    "title": "STFC-Beratungssystem neu geordnet",
+    "summary": "Heute wurde die Infrastruktur hinter der STFC-Beratung neu geordnet. Projekt-Prompt, Accountdaten, Advisor Context und Captain's Log haben nun klar getrennte Aufgaben - weniger Redundanz, weniger Pflegefehler.",
+    "tags": [
+      "Strategie"
+    ]
+  },
+  {
+    "date": "2026-10-05",
+    "slug": "2026-10-05-einrichtung-des-stfc-account-logbuchs",
+    "title": "Einrichtung des STFC Account Logbuchs",
+    "summary": "Heute wurde aus einer schlichten Word-Datei ein echtes Bordlogbuch. Wenn ausdrücklich „Schreib einen Logbucheintrag dazu“ gesagt wird, wird der betreffende Inhalt hier festgehalten. Das Logbuch entscheidet nicht selbst, ob ein …",
+    "tags": [
+      "Strategie"
+    ]
   }
 ]
