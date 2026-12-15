@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Technische Referenzdatenbank aus Spock-Daten aufgebaut | Quarks Consulting</title><meta name="description" content="Heute wurde die technische Basis der STFC-Beratung deutlich erweitert. Aus mehreren HAR-Mitschnitten von Spock&#39;s Club wurden die statischen Spieldefinitionen für Fleet Commander, Officer, Research und Artefakte erschlossen. Ziel …"><link rel="stylesheet" href="/stfc/logbook/style.css"></head><body><div class="wrap"><nav aria-label="Brotkrumennavigation"><a href="/">PCler</a><span aria-hidden="true">/</span><a href="/stfc/">STFC</a><span aria-hidden="true">/</span><a href="/stfc/logbook/">Captain’s Log</a></nav><main><header class="hero"><div class="eyebrow">Captain’s Log · Quarks Consulting</div><time datetime="2026-10-05">05.10.2026</time><h1>Technische Referenzdatenbank aus Spock-Daten aufgebaut</h1><p>Heute wurde die technische Basis der STFC-Beratung deutlich erweitert. Aus mehreren HAR-Mitschnitten von Spock&#39;s Club wurden die statischen Spieldefinitionen für Fleet Commander, Officer, Research und Artefakte erschlossen. Ziel …</p></header><div class="content"><article>
+<p>ACCOUNT</p>
+<p>BORDZEIT</p>
+<p>STATUS</p>
+<p>ARCHIV</p>
+<p>QuarksConsulting</p>
+<p>05.10.2026</p>
+<p>DATA UPDATE</p>
+<p>Eintrag 003</p>
+<h2>Captain&#39;s Note</h2>
+<p>Heute wurde die technische Basis der STFC-Beratung deutlich erweitert. Aus mehreren HAR-Mitschnitten von Spock&#39;s Club wurden die statischen Spieldefinitionen für Fleet Commander, Officer, Research und Artefakte erschlossen. Ziel war nicht nur eine ID-Übersetzung, sondern eine belastbare Referenz, mit der Account-Snapshots künftig bis auf konkrete Skill-, Rank- und Levelwerte ausgewertet werden können.</p>
+<h2>Mission Log</h2>
+<p>FC</p>
+<h2>Fleet Commander vollständig aufgeschlüsselt</h2>
+<p>Die Fleet-Commander-API und die zugehörigen Research-Trees wurden identifiziert. Für 9 Fleet Commander stehen Skilltrees, Skills, Unlocks, Requirements, Kosten und echte Levelkurven zur Verfügung. Beispiel: Admiral Kirk – „Take us Out“ besitzt 15 reale Stufen mit einer Kurve von 5 bis 40 Impulse Speed.</p>
+<p>OFFICER</p>
+<h2>Officer-Abilities inklusive technischer Buffs</h2>
+<p>Für 301 Officer wurden Captain Maneuvers, Officer Abilities, Rankwerte und technische Buff-Spezifikationen erfasst. Sichtbare Fähigkeiten und zusätzliche technische Teil-Buffs bleiben getrennt, damit komplexe Mechaniken später nicht durch vereinfachte Rank-Interpretationen verfälscht werden.</p>
+<p>R&amp;D</p>
+<h2>Research und Artefakte erschlossen</h2>
+<p>Die Research-API liefert 2.649 Research-Definitionen; Artefakte sind darin als eigener Research-Tree enthalten. 117 Artefakte wurden zusätzlich als kompakter Auszug separiert. Levelkurven, Chancen und technische Buff-Informationen sind maschinenlesbar verfügbar.</p>
+<h2>Architecture Decision</h2>
+<p>Die ursprünglich zentrale Excel-Referenzdatei erwies sich mit wachsenden Leveltabellen als unhandlich für regelmäßige maschinelle Analysen. Sie bleibt als menschenlesbare Übersicht und Fallback erhalten. Die technische Primärreferenz wurde deshalb auf spezialisierte JSON-Dateien umgestellt:</p>
+<p>FC JSON</p>
+<p>STFC_Reference_FleetCommanders.json</p>
+<p>Fleet Commander, Skilltrees, Skills, Levelkurven, Kosten und Requirements.</p>
+<p>OFF JSON</p>
+<p>STFC_Reference_Officers.json</p>
+<p>Officer, Captain Maneuvers, Officer Abilities, Rankwerte und technische Buffs.</p>
+<p>RES JSON</p>
+<p>STFC_Reference_Research.json</p>
+<p>2.649 Researches inklusive kompletter Buff- und Levelkurven; Artefakte technisch enthalten.</p>
+<p>ART JSON</p>
+<p>STFC_Reference_Artifacts.json</p>
+<p>Kompakter Auszug mit 117 Artefakten für schnelle artefaktspezifische Lookups.</p>
+<h2>Command Decisions</h2>
+<p>Der SharePoint-Index wurde um die neuen Referenzen ergänzt und der Zugriff erfolgreich getestet. Künftig gilt für technische Referenzdaten: spezialisierte JSON-Referenz vor Excel. Die zentrale Arbeitslogik lautet damit: aktueller Account-Export → passende JSON-Referenz → Advisor Context. Nur die für eine konkrete Frage benötigte Domäne wird geladen. Die Excel-Datei wird nur noch verwendet, wenn eine Information nicht bereits in einer spezialisierten JSON-Referenz vorhanden ist.</p>
+<p>Outcome</p>
+<p>VALUE</p>
+<h2>Vom ID-Lookup zur echten Accountanalyse</h2>
+<p>Die Beratung kann nun nicht nur erkennen, welcher Skill oder welche Forschung hinter einer Scopely-ID steckt, sondern auch den tatsächlichen Wert des aktuellen Levels bestimmen. Damit werden Crew-, Fleet-Commander-, Research- und Artefaktentscheidungen reproduzierbarer und deutlich weniger anfällig für veraltete Gesprächsinformationen.</p>
+<h2>Ferengi Assessment</h2>
+<p>Ferengi-Leitspruch: „Eine Liste sagt Dir, was Du besitzt. Eine gute Datenbank sagt Dir, was es wert ist.“</p>
+</article><p class="notice">Historischer Logbucheintrag vom 05.10.2026, für die öffentliche Ausgabe formatiert und gegebenenfalls redaktionell angepasst. Zahlen und Planungen beziehen sich auf den damaligen Stand.</p><p><a href="/stfc/logbook/">← Alle Logbucheinträge</a></p></div><footer><span>© <span id="y"></span> PCler · Quarks Consulting</span><a href="/stfc/">STFC Command Center</a></footer></main></div><script src="/stfc/logbook/year.js" defer></script></body></html>
