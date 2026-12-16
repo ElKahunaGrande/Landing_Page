@@ -1,231 +1,38 @@
 <!doctype html>
 <html lang="de">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>PCler</title>
-  <meta name="description" content="PCler – persönliche Landingpage" />
-  <style>
-    :root{
-      --bg: #0b1220;
-      --card: rgba(255,255,255,.06);
-      --card2: rgba(255,255,255,.08);
-      --text: rgba(255,255,255,.92);
-      --muted: rgba(255,255,255,.70);
-      --line: rgba(255,255,255,.14);
-      --shadow: 0 18px 60px rgba(0,0,0,.35);
-      --radius: 18px;
-    }
-
-    * { box-sizing: border-box; }
-    body{
-      margin:0;
-      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
-      color: var(--text);
-      background:
-        radial-gradient(1000px 600px at 15% 10%, rgba(77,163,255,.25), transparent 60%),
-        radial-gradient(900px 600px at 85% 0%, rgba(123,92,255,.22), transparent 55%),
-        radial-gradient(900px 600px at 50% 120%, rgba(77,163,255,.12), transparent 60%),
-        var(--bg);
-      min-height: 100vh;
-      display:flex;
-      align-items:center;
-      justify-content:center;
-      padding: 48px 16px;
-    }
-
-    .wrap{ width: min(900px, 100%); }
-
-    header{
-      display:flex;
-      align-items:center;
-      justify-content:flex-start;
-      margin-bottom: 18px;
-    }
-
-    .brand{
-      display:flex;
-      align-items:center;
-      gap: 14px;
-      user-select:none;
-    }
-
-    .mark{
-      width: 44px;
-      height: 44px;
-      border-radius: 14px;
-      background: linear-gradient(135deg, rgba(77,163,255,.95), rgba(123,92,255,.95));
-      box-shadow: var(--shadow);
-      display:grid;
-      place-items:center;
-      font-weight: 800;
-      letter-spacing: .5px;
-    }
-
-    .word strong{
-      font-size: 22px;
-      letter-spacing: .2px;
-    }
-
-    main{
-      border: 1px solid var(--line);
-      background: linear-gradient(180deg, var(--card), rgba(255,255,255,.03));
-      border-radius: var(--radius);
-      box-shadow: var(--shadow);
-      overflow:hidden;
-    }
-
-    .hero{
-      padding: 28px 26px 18px;
-      border-bottom: 1px solid var(--line);
-      background: linear-gradient(135deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
-    }
-
-    .hero h1{
-      margin: 0 0 10px;
-      font-size: 28px;
-      letter-spacing: .2px;
-    }
-    .hero p{
-      margin: 0;
-      color: var(--muted);
-      font-size: 15px;
-      max-width: 75ch;
-      line-height: 1.6;
-    }
-
-    .grid{
-      display:grid;
-      grid-template-columns: repeat(12, 1fr);
-      gap: 14px;
-      padding: 18px;
-    }
-
-    .card{
-      grid-column: span 6;
-      border: 1px solid var(--line);
-      background: var(--card2);
-      border-radius: 16px;
-      padding: 16px;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .card h2{
-      margin: 0 0 8px;
-      font-size: 16px;
-    }
-    .card p{
-      margin: 0;
-      color: var(--muted);
-      font-size: 14px;
-      line-height: 1.55;
-    }
-
-    .actions{
-      margin-top: auto;
-      padding-top: 12px;
-    }
-
-    a.btn{
-      display:inline-flex;
-      align-items:center;
-      padding: 11px 16px;
-      border-radius: 12px;
-      text-decoration:none;
-      background: linear-gradient(135deg, rgba(77,163,255,.95), rgba(123,92,255,.95));
-      color: var(--text);
-      font-weight: 600;
-      font-size: 14px;
-      box-shadow: 0 14px 40px rgba(77,163,255,.20);
-    }
-
-    a.btn:hover{ filter: brightness(1.05); }
-
-    footer{
-      display:flex;
-      justify-content:space-between;
-      padding: 14px 18px;
-      border-top: 1px solid var(--line);
-      background: rgba(0,0,0,.18);
-      color: var(--muted);
-      font-size: 13px;
-      flex-wrap: wrap;
-    }
-
-    footer a{
-      color: rgba(255,255,255,.85);
-      text-decoration: none;
-      border-bottom: 1px dashed rgba(255,255,255,.25);
-    }
-    footer a:hover{ border-bottom-color: rgba(255,255,255,.60); }
-
-    @media (max-width: 760px){
-      .card{ grid-column: span 12; }
-      .hero h1{ font-size: 24px; }
-    }
-  
-    a.btn:focus-visible, footer a:focus-visible, .back:focus-visible { outline: 3px solid #a9ccff; outline-offset: 4px; }
-    footer { gap: 8px 16px; }
-    .version { white-space: nowrap; }
-    .back { color: var(--text); text-decoration: none; font-size: 14px; }
-    .back:hover { text-decoration: underline; }
-    .wide { grid-column: span 12; }
-    .eyebrow { color: #a9ccff; font-size: 12px; font-weight: 700; letter-spacing: 1.4px; margin-bottom: 10px; }
-    .note { padding: 0 18px 18px; color: var(--muted); font-size: 13px; line-height: 1.6; margin: 0; }
-  </style>
+  <meta name="description" content="Persönliche Projekte und Kontaktmöglichkeiten von PCler.">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script src="/stfc/logbook/year.js" defer></script>
 </head>
-<body>
+<body class="landing">
   <div class="wrap">
-    <header>
-      <div class="brand">
-        <div class="mark">PC</div>
-        <div class="word">
-          <strong>PCler</strong>
-        </div>
-      </div>
-    </header>
-
+    <header class="site-header"><a class="brand" href="/" aria-label="PCler – Startseite"><span class="mark" aria-hidden="true">PC</span><strong>PCler</strong></a></header>
     <main>
       <section class="hero">
         <h1>Willkommen</h1>
-        <p>
-          Diese Seite ist der öffentliche Einstiegspunkt. Inhalte werden nach und nach ergänzt.
-        </p>
+        <p>Meine Projekte und persönlichen Kontaktmöglichkeiten.</p>
       </section>
-
-      <section class="grid">
-        <div class="card">
+      <section class="grid" aria-label="Projekte und Kontakt">
+        <a class="tile" href="https://forms.office.com/e/HMbd8QhFtr" target="_blank" rel="noopener noreferrer">
+          <svg class="card-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
           <h2>Kontakt</h2>
-          <p>
-            Schreib mir eine Nachricht.
-          </p>
-          <div class="actions">
-            <a class="btn" href="https://forms.office.com/e/HMbd8QhFtr" target="_blank" rel="noopener">
-              Nachricht senden
-            </a>
-          </div>
-        </div>
-        <div class="card">
+          <p>Schreib mir eine Nachricht.</p>
+          <span class="tile-action">Nachricht senden <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg><span class="sr-only"> (öffnet in neuem Tab)</span></span>
+        </a>
+        <a class="tile" href="/stfc/">
+          <svg class="card-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2"/><ellipse cx="12" cy="12" rx="10" ry="5" transform="rotate(-40 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="5" transform="rotate(40 12 12)"/></svg>
           <h2>STFC Command Center</h2>
           <p>Quarks Consulting – Ferengi-Strategien, Spielwissen und das Captain’s Logbuch.</p>
-          <div class="actions">
-            <a class="btn" href="/stfc/">Command Center öffnen</a>
-          </div>
-        </div>
+          <span class="tile-action">Command Center öffnen <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span>
+        </a>
       </section>
-
-      <footer>
-        <span>© <span id="y"></span> PCler · <span class="version">v1.2.0</span></span>
-        <span>
-          <a href="https://pcler.sharepoint.com/sites/Start">Interner Bereich (SharePoint)</a>
-        </span>
-      </footer>
+      <footer><span>© <span id="y">2026</span> PCler · <span class="version">v1.3.0</span></span><a class="icon-link" href="https://pcler.sharepoint.com/sites/Start"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg> Interner Bereich (SharePoint)</a></footer>
     </main>
   </div>
-
-  <script>
-    document.getElementById("y").textContent = new Date().getFullYear();
-  </script>
 </body>
 </html>

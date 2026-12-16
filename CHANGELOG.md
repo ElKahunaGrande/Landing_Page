@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.3.0] – zur Abnahme
+- Einheitliche Designbasis, PC-Favicon und dezente Outline-Piktogramme ohne externe Abhängigkeit.
+- Vollständig anklickbare Kacheln mit Hover- und Tastaturfokus; konsistente Brotkrumennavigation.
+- Quarks Consulting als Kopfbereich des Command Centers und automatische Vorschau des neuesten Logbucheintrags aus posts.json.
+- Goldene Logbuch-Akzente, Suche und sämtliche Artikel-URLs unverändert; keine Änderungen an den Beiträgen.
+
 ## Content-Release – Historisches Logbuch (zur Abnahme)
 - 42 historische Beiträge vom 05.10. bis 15.12.2026, davon 39 neu und drei inhaltlich erweitert.
 - Originale Ingame-Details weitgehend erhalten, bestehende Artikel-URLs unverändert, V1.2.0 bleibt bestehen.
