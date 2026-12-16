@@ -17,3 +17,6 @@ Fehlerhafte Änderungen per Revert-Commit auf einem neuen Branch rückgängig ma
 Ein Beitrag besteht aus einer eigenständigen HTML-Datei in `stfc/logbook/posts/` und einem Metadatensatz in `stfc/logbook/posts.json`. Eindeutiger Slug (ISO-Datum plus Stichwort), ISO-Datum, Titel, Kurzbeschreibung, Kategorien. Die Übersicht sortiert automatisch neueste zuerst, bietet Suche und lädt weitere Treffer portionsweise. Das Styling liegt zentral in `style.css`; `blog.js` verwaltet die Übersicht. Artikel-URLs nach Veröffentlichung stabil halten. Bei neuen Beiträgen auch die No-JS-Links in der Übersicht ergänzen (oder aktuell halten). Keine Software-Versionsänderung für rein redaktionelle Beiträge. Private Originale bleiben außerhalb des öffentlichen Repositorys.
 
 Historischer Content-Import: Spielbezogene Details und Ingame-Zahlen möglichst originalgetreu übernehmen; keine vertraulichen Zugangsdaten oder internen Links. Softwareversion bleibt bei Content-Releases unverändert.
+
+## Designbasis ab v1.3.0
+`assets/site.css` enthält gemeinsame Layout-, Farb-, Navigations- und Fokusregeln; `stfc/logbook/style.css` ergänzt die goldenen Logbuch-Akzente. Die Vorschau im Command Center liest automatisch `posts.json` und fällt bei Fehlern auf den permanenten Logbuch-Link zurück. Piktogramme und Favicon sind lokale SVGs ohne CDN oder externe Bibliothek.
